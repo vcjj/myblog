@@ -1,0 +1,61 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { getAllTags, getPublishedPosts } from "@lib/posts";
+
+const posts = await getPublishedPosts();
+const tags = getAllTags(posts);
+---
+
+<BaseLayout title="标签" description="按主题浏览博客文章。">
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Tags</p>
+      <h1 class="page-title">标签</h1>
+      <p class="lead">从主题进入文章，比时间线更适合回看一条思路的演化。</p>
+      {tags.length > 0 ? (
+        <div class="tags">
+          {tags.map((tag) => (
+            <a href={tag.href}>
+              {tag.name}
+              <span>{tag.count}</span>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="empty">还没有可展示的标签。请在文章 frontmatter 的 <code>tags</code> 字段中添加标签。</p>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .tags {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.8rem;
+    margin-top: 2rem;
+  }
+
+  .tags a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 750;
+    text-decoration: none;
+  }
+
+  span {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .empty {
+    margin-top: 2rem;
+    color: var(--muted);
+  }
+</style>

@@ -1,0 +1,133 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "./BaseLayout.astro";
+import TagList from "@components/TagList.astro";
+import { formatDate, getReadingTime } from "@lib/posts";
+
+interface Props {
+  post: CollectionEntry<"blog">;
+  previous?: CollectionEntry<"blog">;
+  next?: CollectionEntry<"blog">;
+}
+
+const { post, previous, next } = Astro.props;
+---
+
+<BaseLayout title={post.data.title} description={post.data.description} image={post.data.cover} type="article">
+  <article class="narrow article">
+    <header class="article-header">
+      <p class="eyebrow">{formatDate(post.data.date)} · {getReadingTime(post.body)}</p>
+      <h1>{post.data.title}</h1>
+      <p class="description">{post.data.description}</p>
+      <TagList tags={post.data.tags} />
+    </header>
+
+    <div class="content">
+      <slot />
+    </div>
+
+    <nav class="post-nav" aria-label="文章导航">
+      <div>
+        {previous && (
+          <a href={`/blog/${previous.id}`}>
+            <span>上一篇</span>
+            {previous.data.title}
+          </a>
+        )}
+      </div>
+      <div>
+        {next && (
+          <a href={`/blog/${next.id}`}>
+            <span>下一篇</span>
+            {next.data.title}
+          </a>
+        )}
+      </div>
+    </nav>
+  </article>
+</BaseLayout>
+
+<style>
+  .article {
+    padding: 3rem 0 4rem;
+  }
+
+  .article-header {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.1rem, 6vw, 3.7rem);
+    line-height: 1.08;
+  }
+
+  .description {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.12rem;
+  }
+
+  .content :global(h2) {
+    margin-top: 2.4rem;
+    font-size: 1.65rem;
+    line-height: 1.25;
+  }
+
+  .content :global(h3) {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+  }
+
+  .content :global(p),
+  .content :global(ul),
+  .content :global(ol) {
+    margin: 1rem 0;
+  }
+
+  .content :global(blockquote) {
+    margin: 1.5rem 0;
+    border-left: 4px solid var(--accent);
+    padding-left: 1rem;
+    color: var(--muted);
+  }
+
+  .post-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 3rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+  }
+
+  .post-nav div:last-child {
+    text-align: right;
+  }
+
+  .post-nav a {
+    display: grid;
+    gap: 0.25rem;
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .post-nav span {
+    color: var(--muted);
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+
+  @media (max-width: 640px) {
+    .post-nav {
+      grid-template-columns: 1fr;
+    }
+
+    .post-nav div:last-child {
+      text-align: left;
+    }
+  }
+</style>

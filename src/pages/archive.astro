@@ -1,0 +1,83 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { formatDate, getPublishedPosts, getReadingTime } from "@lib/posts";
+
+const posts = await getPublishedPosts();
+const grouped = posts.reduce<Record<string, typeof posts>>((groups, post) => {
+  const year = String(post.data.date.getFullYear());
+  groups[year] ??= [];
+  groups[year].push(post);
+  return groups;
+}, {});
+---
+
+<BaseLayout title="归档" description="按年份浏览全部文章。">
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Archive</p>
+      <h1 class="page-title">归档</h1>
+      <p class="lead">所有已发布文章的时间线。</p>
+    </div>
+  </section>
+
+  <section class="section timeline">
+    <div class="narrow">
+      {Object.entries(grouped).map(([year, yearPosts]) => (
+        <section class="year-group">
+          <h2>{year}</h2>
+          <ol>
+            {yearPosts.map((post) => (
+              <li>
+                <a href={`/blog/${post.id}`}>{post.data.title}</a>
+                <span>{formatDate(post.data.date)} · {getReadingTime(post.body)}</span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .timeline {
+    padding-top: 0;
+  }
+
+  .year-group + .year-group {
+    margin-top: 2.4rem;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    color: var(--accent);
+    font-size: 1.5rem;
+  }
+
+  ol {
+    display: grid;
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    gap: 0.2rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.85rem;
+  }
+
+  a {
+    color: var(--text);
+    font-size: 1.08rem;
+    font-weight: 750;
+    text-decoration: none;
+  }
+
+  span {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>

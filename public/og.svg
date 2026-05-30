@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fbfaf7"/>
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" stroke="#deded7" stroke-width="2"/>
+  <text x="120" y="250" fill="#20211f" font-family="Arial, sans-serif" font-size="72" font-weight="700">王的技术札记</text>
+  <text x="120" y="340" fill="#62675f" font-family="Arial, sans-serif" font-size="34">工程实践、产品思考和长期学习</text>
+  <rect x="120" y="410" width="210" height="58" rx="29" fill="#176b5f"/>
+  <text x="154" y="449" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">myblog</text>
+</svg>
