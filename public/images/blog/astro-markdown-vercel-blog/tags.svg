@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#fbfaf7"/>
+  <rect x="0" y="0" width="1440" height="90" fill="#fbfaf7" stroke="#deded7"/>
+  <text x="86" y="58" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="700">王的技术札记</text>
+  <text x="1050" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">文章</text>
+  <text x="1135" y="58" fill="#20211f" font-family="Arial, sans-serif" font-size="22" font-weight="800">标签</text>
+  <text x="1220" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">归档</text>
+  <text x="1305" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">RSS</text>
+  <text x="86" y="180" fill="#176b5f" font-family="Arial, sans-serif" font-size="20" font-weight="800">TAGS</text>
+  <text x="86" y="265" fill="#20211f" font-family="Arial, sans-serif" font-size="64" font-weight="800">标签</text>
+  <text x="86" y="340" fill="#62675f" font-family="Arial, sans-serif" font-size="30">从主题进入文章，比时间线更适合回看一条思路的演化。</text>
+  <g fill="#ffffff" stroke="#deded7" stroke-width="2">
+    <rect x="86" y="440" width="570" height="96" rx="8"/>
+    <rect x="704" y="440" width="570" height="96" rx="8"/>
+    <rect x="86" y="580" width="570" height="96" rx="8"/>
+    <rect x="704" y="580" width="570" height="96" rx="8"/>
+  </g>
+  <text x="142" y="502" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="800">工程实践</text>
+  <text x="590" y="502" fill="#62675f" font-family="Arial, sans-serif" font-size="28" font-weight="800">2</text>
+  <text x="760" y="502" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="800">写作</text>
+  <text x="1208" y="502" fill="#62675f" font-family="Arial, sans-serif" font-size="28" font-weight="800">3</text>
+  <text x="142" y="642" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="800">知识管理</text>
+  <text x="590" y="642" fill="#62675f" font-family="Arial, sans-serif" font-size="28" font-weight="800">1</text>
+  <text x="760" y="642" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="800">Astro</text>
+  <text x="1208" y="642" fill="#62675f" font-family="Arial, sans-serif" font-size="28" font-weight="800">2</text>
+</svg>

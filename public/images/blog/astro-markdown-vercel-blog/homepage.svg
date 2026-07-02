@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#fbfaf7"/>
+  <rect x="0" y="0" width="1440" height="90" fill="#fbfaf7" stroke="#deded7"/>
+  <text x="86" y="58" fill="#20211f" font-family="Arial, sans-serif" font-size="28" font-weight="700">王的技术札记</text>
+  <text x="1050" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">文章</text>
+  <text x="1135" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">标签</text>
+  <text x="1220" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">归档</text>
+  <text x="1305" y="58" fill="#62675f" font-family="Arial, sans-serif" font-size="22" font-weight="700">RSS</text>
+  <rect x="0" y="90" width="1440" height="360" fill="#f1f5f2"/>
+  <text x="86" y="185" fill="#176b5f" font-family="Arial, sans-serif" font-size="18" font-weight="700">PERSONAL TECH BLOG</text>
+  <text x="86" y="270" fill="#20211f" font-family="Arial, sans-serif" font-size="58" font-weight="800">写工程、产品和长期学习中的确定感。</text>
+  <text x="86" y="330" fill="#62675f" font-family="Arial, sans-serif" font-size="25">记录工程实践、产品思考和长期学习的个人技术博客。</text>
+  <rect x="86" y="370" width="132" height="52" rx="8" fill="#176b5f"/>
+  <text x="111" y="404" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700">阅读文章</text>
+  <rect x="234" y="370" width="132" height="52" rx="8" fill="#ffffff" stroke="#deded7"/>
+  <text x="259" y="404" fill="#20211f" font-family="Arial, sans-serif" font-size="20" font-weight="700">查看归档</text>
+  <text x="86" y="525" fill="#176b5f" font-family="Arial, sans-serif" font-size="18" font-weight="700">LATEST</text>
+  <text x="86" y="575" fill="#20211f" font-family="Arial, sans-serif" font-size="34" font-weight="800">最新文章</text>
+  <g fill="#ffffff" stroke="#deded7">
+    <rect x="86" y="620" width="395" height="210" rx="8"/>
+    <rect x="523" y="620" width="395" height="210" rx="8"/>
+    <rect x="960" y="620" width="395" height="210" rx="8"/>
+  </g>
+  <text x="116" y="665" fill="#62675f" font-family="Arial, sans-serif" font-size="18">2026年7月3日 · 3 分钟阅读</text>
+  <text x="116" y="715" fill="#20211f" font-family="Arial, sans-serif" font-size="26" font-weight="800">用 Astro + Markdown + Vercel 搭建个人博客</text>
+  <text x="116" y="762" fill="#62675f" font-family="Arial, sans-serif" font-size="20">记录完整搭建和部署过程。</text>
+  <text x="553" y="665" fill="#62675f" font-family="Arial, sans-serif" font-size="18">2026年5月28日 · 1 分钟阅读</text>
+  <text x="553" y="715" fill="#20211f" font-family="Arial, sans-serif" font-size="26" font-weight="800">第一篇博客：把写作系统搭起来</text>
+  <text x="990" y="665" fill="#62675f" font-family="Arial, sans-serif" font-size="18">2026年5月27日 · 1 分钟阅读</text>
+  <text x="990" y="715" fill="#20211f" font-family="Arial, sans-serif" font-size="26" font-weight="800">技术笔记如何长期可用</text>
+</svg>

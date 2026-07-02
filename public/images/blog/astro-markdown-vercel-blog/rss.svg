@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#fbfaf7"/>
+  <rect x="280" y="80" width="880" height="760" rx="12" fill="#ffffff" stroke="#deded7"/>
+  <text x="340" y="160" fill="#176b5f" font-family="Arial, sans-serif" font-size="18" font-weight="800">RSS FEED</text>
+  <text x="340" y="230" fill="#20211f" font-family="Arial, sans-serif" font-size="54" font-weight="800">王的技术札记</text>
+  <text x="340" y="288" fill="#62675f" font-family="Arial, sans-serif" font-size="23">记录工程实践、产品思考和长期学习的个人技术博客。</text>
+  <rect x="340" y="330" width="760" height="90" rx="8" fill="#fbfaf7" stroke="#deded7"/>
+  <text x="370" y="370" fill="#62675f" font-family="Arial, sans-serif" font-size="20">这是标准 RSS 订阅源。复制当前地址到 RSS 阅读器即可订阅：</text>
+  <text x="370" y="400" fill="#20211f" font-family="Arial, sans-serif" font-size="18">https://your-domain.com/rss.xml</text>
+  <line x1="340" y1="475" x2="1100" y2="475" stroke="#deded7"/>
+  <text x="340" y="530" fill="#176b5f" font-family="Arial, sans-serif" font-size="28" font-weight="800">用 Astro + Markdown + Vercel 搭建个人博客</text>
+  <text x="340" y="572" fill="#62675f" font-family="Arial, sans-serif" font-size="20">记录从空项目开始搭建个人技术博客的完整过程。</text>
+  <text x="340" y="608" fill="#62675f" font-family="Arial, sans-serif" font-size="18">Fri, 03 Jul 2026 00:00:00 GMT</text>
+  <line x1="340" y1="660" x2="1100" y2="660" stroke="#deded7"/>
+  <text x="340" y="715" fill="#176b5f" font-family="Arial, sans-serif" font-size="28" font-weight="800">第一篇博客：把写作系统搭起来</text>
+  <text x="340" y="757" fill="#62675f" font-family="Arial, sans-serif" font-size="20">用 Astro 和 Markdown 建一个轻量、稳定的个人技术博客。</text>
+</svg>

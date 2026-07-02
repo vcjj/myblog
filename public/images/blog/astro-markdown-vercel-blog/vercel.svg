@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <rect width="1440" height="920" fill="#0b0b0b"/>
+  <rect x="140" y="90" width="1160" height="740" rx="14" fill="#ffffff"/>
+  <text x="190" y="160" fill="#000000" font-family="Arial, sans-serif" font-size="30" font-weight="800">Vercel Project Settings</text>
+  <text x="190" y="205" fill="#666666" font-family="Arial, sans-serif" font-size="20">Deploy an Astro static site from GitHub</text>
+  <rect x="190" y="260" width="1060" height="92" rx="8" fill="#fafafa" stroke="#e5e5e5"/>
+  <text x="220" y="298" fill="#666666" font-family="Arial, sans-serif" font-size="18">Framework Preset</text>
+  <text x="220" y="330" fill="#000000" font-family="Arial, sans-serif" font-size="24" font-weight="800">Astro</text>
+  <rect x="190" y="382" width="1060" height="92" rx="8" fill="#fafafa" stroke="#e5e5e5"/>
+  <text x="220" y="420" fill="#666666" font-family="Arial, sans-serif" font-size="18">Build Command</text>
+  <text x="220" y="452" fill="#000000" font-family="Arial, sans-serif" font-size="24" font-weight="800">npm run build</text>
+  <rect x="190" y="504" width="1060" height="92" rx="8" fill="#fafafa" stroke="#e5e5e5"/>
+  <text x="220" y="542" fill="#666666" font-family="Arial, sans-serif" font-size="18">Output Directory</text>
+  <text x="220" y="574" fill="#000000" font-family="Arial, sans-serif" font-size="24" font-weight="800">dist</text>
+  <rect x="190" y="626" width="1060" height="92" rx="8" fill="#fafafa" stroke="#e5e5e5"/>
+  <text x="220" y="664" fill="#666666" font-family="Arial, sans-serif" font-size="18">Production Branch</text>
+  <text x="220" y="696" fill="#000000" font-family="Arial, sans-serif" font-size="24" font-weight="800">main</text>
+  <rect x="1080" y="746" width="170" height="54" rx="8" fill="#000000"/>
+  <text x="1126" y="781" fill="#ffffff" font-family="Arial, sans-serif" font-size="21" font-weight="800">Deploy</text>
+</svg>
