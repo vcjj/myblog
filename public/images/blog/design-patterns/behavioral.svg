@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#f5f5f7"/>
+  <text x="720" y="76" text-anchor="middle" fill="#1d1d1f" font-family="Arial, sans-serif" font-size="42" font-weight="700">行为型模式：把变化的流程和决策拆出来</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="110" y="150" width="1220" height="560" rx="28" fill="#fff" stroke="#d2d2d7"/>
+    <text x="170" y="220" fill="#1d1d1f" font-size="30" font-weight="700">流程控制</text>
+    <text x="170" y="265" fill="#6e6e73" font-size="21">模板方法 · 命令 · 职责链</text>
+    <text x="170" y="345" fill="#1d1d1f" font-size="30" font-weight="700">对象协作</text>
+    <text x="170" y="390" fill="#6e6e73" font-size="21">观察者 · 中介者 · 迭代器 · 访问者</text>
+    <text x="170" y="470" fill="#1d1d1f" font-size="30" font-weight="700">状态与算法</text>
+    <text x="170" y="515" fill="#6e6e73" font-size="21">状态 · 策略 · 备忘录 · 解释器</text>
+    <circle cx="1040" cy="290" r="88" fill="#f5f5f7" stroke="#0066cc" stroke-width="4"/>
+    <text x="1040" y="283" text-anchor="middle" fill="#0066cc" font-size="24" font-weight="700">职责</text>
+    <text x="1040" y="320" text-anchor="middle" fill="#0066cc" font-size="24" font-weight="700">流转</text>
+    <path d="M930 485 C1010 415, 1090 415, 1168 485" fill="none" stroke="#0066cc" stroke-width="4"/>
+    <path d="M1168 485 l-20 -7 l7 20" fill="none" stroke="#0066cc" stroke-width="4"/>
+  </g>
+  <text x="720" y="805" text-anchor="middle" fill="#6e6e73" font-family="Arial, sans-serif" font-size="20">共同目标：把 if/else、状态切换、通知和算法选择从业务主体中拆出去</text>
+</svg>

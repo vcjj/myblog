@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820">
+  <rect width="1440" height="820" fill="#f5f5f7"/>
+  <text x="720" y="82" text-anchor="middle" fill="#1d1d1f" font-family="Arial, sans-serif" font-size="42" font-weight="700">创建型模式：把对象创建从业务流程中抽离</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="120" y="180" width="270" height="420" rx="22" fill="#fff" stroke="#d2d2d7"/>
+    <text x="155" y="240" fill="#1d1d1f" font-size="28" font-weight="700">单例</text>
+    <text x="155" y="285" fill="#6e6e73" font-size="19">全局唯一实例</text>
+    <text x="155" y="340" fill="#0066cc" font-size="18">配置中心</text>
+    <text x="155" y="375" fill="#0066cc" font-size="18">线程池</text>
+    <rect x="435" y="180" width="270" height="420" rx="22" fill="#fff" stroke="#d2d2d7"/>
+    <text x="470" y="240" fill="#1d1d1f" font-size="28" font-weight="700">工厂</text>
+    <text x="470" y="285" fill="#6e6e73" font-size="19">隐藏创建细节</text>
+    <text x="470" y="340" fill="#0066cc" font-size="18">简单工厂</text>
+    <text x="470" y="375" fill="#0066cc" font-size="18">工厂方法</text>
+    <text x="470" y="410" fill="#0066cc" font-size="18">抽象工厂</text>
+    <rect x="750" y="180" width="270" height="420" rx="22" fill="#fff" stroke="#d2d2d7"/>
+    <text x="785" y="240" fill="#1d1d1f" font-size="28" font-weight="700">原型</text>
+    <text x="785" y="285" fill="#6e6e73" font-size="19">复制已有对象</text>
+    <text x="785" y="340" fill="#0066cc" font-size="18">浅拷贝</text>
+    <text x="785" y="375" fill="#0066cc" font-size="18">深拷贝</text>
+    <rect x="1065" y="180" width="270" height="420" rx="22" fill="#fff" stroke="#d2d2d7"/>
+    <text x="1100" y="240" fill="#1d1d1f" font-size="28" font-weight="700">建造者</text>
+    <text x="1100" y="285" fill="#6e6e73" font-size="19">分步骤构建复杂对象</text>
+    <text x="1100" y="340" fill="#0066cc" font-size="18">Builder</text>
+    <text x="1100" y="375" fill="#0066cc" font-size="18">Director</text>
+  </g>
+  <path d="M260 655 H1180" stroke="#0066cc" stroke-width="4" stroke-linecap="round"/>
+  <text x="720" y="710" text-anchor="middle" fill="#6e6e73" font-family="Arial, sans-serif" font-size="20">共同目标：业务代码只使用对象，不关心对象怎么被创建</text>
+</svg>

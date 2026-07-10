@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="860" viewBox="0 0 1440 860">
+  <rect width="1440" height="860" fill="#f5f5f7"/>
+  <text x="720" y="86" text-anchor="middle" fill="#1d1d1f" font-family="Arial, sans-serif" font-size="44" font-weight="700">Java 设计模式知识地图</text>
+  <text x="720" y="128" text-anchor="middle" fill="#6e6e73" font-family="Arial, sans-serif" font-size="22">原则约束设计，模式沉淀协作结构</text>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect x="110" y="210" width="1220" height="120" rx="24" fill="#fff" stroke="#d2d2d7" filter="url(#shadow)"/>
+  <text x="155" y="260" fill="#0066cc" font-family="Arial, sans-serif" font-size="26" font-weight="700">七大设计原则</text>
+  <text x="155" y="300" fill="#1d1d1f" font-family="Arial, sans-serif" font-size="22">单一职责 · 接口隔离 · 依赖倒转 · 里氏替换 · 开闭原则 · 迪米特法则 · 合成复用</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="110" y="410" width="380" height="300" rx="24" fill="#fff" stroke="#d2d2d7" filter="url(#shadow)"/>
+    <text x="150" y="462" fill="#1d1d1f" font-size="30" font-weight="700">创建型模式</text>
+    <text x="150" y="505" fill="#6e6e73" font-size="20">关注对象如何创建</text>
+    <text x="150" y="560" fill="#1d1d1f" font-size="21">单例 · 工厂方法 · 抽象工厂</text>
+    <text x="150" y="600" fill="#1d1d1f" font-size="21">原型 · 建造者</text>
+    <rect x="530" y="410" width="380" height="300" rx="24" fill="#fff" stroke="#d2d2d7" filter="url(#shadow)"/>
+    <text x="570" y="462" fill="#1d1d1f" font-size="30" font-weight="700">结构型模式</text>
+    <text x="570" y="505" fill="#6e6e73" font-size="20">关注对象如何组合</text>
+    <text x="570" y="560" fill="#1d1d1f" font-size="21">适配器 · 桥接 · 装饰者</text>
+    <text x="570" y="600" fill="#1d1d1f" font-size="21">组合 · 外观 · 享元 · 代理</text>
+    <rect x="950" y="410" width="380" height="300" rx="24" fill="#fff" stroke="#d2d2d7" filter="url(#shadow)"/>
+    <text x="990" y="462" fill="#1d1d1f" font-size="30" font-weight="700">行为型模式</text>
+    <text x="990" y="505" fill="#6e6e73" font-size="20">关注职责如何流转</text>
+    <text x="990" y="560" fill="#1d1d1f" font-size="21">模板 · 命令 · 访问者 · 迭代器</text>
+    <text x="990" y="600" fill="#1d1d1f" font-size="21">观察者 · 中介者 · 备忘录</text>
+    <text x="990" y="640" fill="#1d1d1f" font-size="21">解释器 · 状态 · 策略 · 职责链</text>
+  </g>
+</svg>
