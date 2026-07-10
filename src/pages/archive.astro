@@ -51,7 +51,8 @@ const grouped = posts.reduce<Record<string, typeof posts>>((groups, post) => {
   h2 {
     margin: 0 0 1rem;
     color: var(--accent);
-    font-size: 1.5rem;
+    font-size: 1.35rem;
+    font-weight: 650;
   }
 
   ol {
@@ -64,20 +65,24 @@ const grouped = posts.reduce<Record<string, typeof posts>>((groups, post) => {
 
   li {
     display: grid;
-    gap: 0.2rem;
+    gap: 0.25rem;
     border-bottom: 1px solid var(--border);
-    padding-bottom: 0.85rem;
+    padding: 1rem 0;
   }
 
   a {
     color: var(--text);
     font-size: 1.08rem;
-    font-weight: 750;
+    font-weight: 650;
     text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--accent);
   }
 
   span {
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 0.86rem;
   }
 </style>
